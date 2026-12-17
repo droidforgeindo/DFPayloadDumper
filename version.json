@@ -1,1 +1,1 @@
-{"changelog": "Parallel extraction (up to 6 partitions at once, largest first) and full ID/EN language switching including the log.", "exeUrl": "https://github.com/droidforgeindo/DFPayloadDumper/releases/download/v1.9/DFPayloadDumper-Setup-v1.9.exe", "versionCode": 19, "versionName": "1.9"}
+{"changelog": "Automatic update check from GitHub on start, plus a Check Update button.", "exeUrl": "https://github.com/droidforgeindo/DFPayloadDumper/releases/download/v1.10/DFPayloadDumper-Setup-v1.10.exe", "versionCode": 20, "versionName": "1.10"}
