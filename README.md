@@ -13,13 +13,13 @@ By **DroidForge Indonesia**.
 - Automatic SHA-256 verification of every extracted image against the payload manifest
 - Extraction timer in the log, success popup with one-click open of the output folder
 - Built-in step-by-step guide (📖 Read Guide button)
+- **Automatic update check** from GitHub on start, plus a Check Update button
 - English / Indonesian interface, including the log
 - Installer edition installs straight to Local Disk C (`C:\DFPayloadDumper`) with Desktop and Start Menu shortcuts
 
 ## Download
 
-Get the latest installer from the [Releases](https://github.com/droidforgeindo/DFPayloadDumper/releases) page:
-`DFPayloadDumper-Setup-v1.9.exe`
+Get the latest installer from the [Releases](https://github.com/droidforgeindo/DFPayloadDumper/releases/latest) page: `DFPayloadDumper-Setup-v1.10.exe`
 
 Requirements: Windows 10/11, 64-bit. No Python needed.
 
