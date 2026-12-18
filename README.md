@@ -19,7 +19,7 @@ By **DroidForge Indonesia**.
 
 ## Download
 
-Get the latest installer from the [Releases](https://github.com/droidforgeindo/DFPayloadDumper/releases/latest) page: `DFPayloadDumper-Setup-v1.10.exe`
+Get the latest installer from the [Releases](https://github.com/droidforgeindo/DFPayloadDumper/releases/latest) page: `DFPayloadDumper-Setup-v1.11.exe`
 
 Requirements: Windows 10/11, 64-bit. No Python needed.
 
